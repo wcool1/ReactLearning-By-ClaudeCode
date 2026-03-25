@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  margin: 0;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 24px;
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.tip {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.text-container {
+  background: #fff;
+  border-radius: 8px;
+  padding: 28px 32px;
+  line-height: 2;
+  font-size: 1rem;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: text;
+  user-select: text;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.highlight {
+  background: #ffe066;
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-style: normal;
+}
+
+.highlight:hover {
+  background: #ffc107;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.count {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+button {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #ff4d4f;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #d9363e;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.user-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.user-bar button {
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  background: #888;
+}
+
+.user-bar button:hover {
+  background: #555;
+}
+
+.auth-container {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+.auth-container h1 {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #4096ff;
+}
+
+.auth-form button {
+  background: #4096ff;
+  margin-top: 4px;
+}
+
+.auth-form button:hover {
+  background: #1677ff;
+}
+
+.error {
+  color: #ff4d4f;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.link-btn {
+  background: none;
+  color: #4096ff;
+  padding: 0;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  background: none;
+  color: #1677ff;
+  text-decoration: underline;
+}
